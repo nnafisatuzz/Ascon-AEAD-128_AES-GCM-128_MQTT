@@ -1,0 +1,6 @@
+alg,messages,plaintext_visible,plaintext_visible_percent
+AESGCM_HW,2700,0,0.0
+AESGCM_SW,2700,0,0.0
+ASCON128,2700,0,0.0
+ASCON_AEAD128,2700,0,0.0
+NONE,2700,2700,100.0
