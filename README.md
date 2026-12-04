@@ -1,4 +1,4 @@
-# Full MQTT run — step by step
+# MQTT run — step by step
 
 *The complete 13,500-message end-to-end experiment: three repetitions, five configurations, three payload profiles, plus the broker observer, 100 injected attacks and the analysis. About thirty minutes from first command to final report.*
 
